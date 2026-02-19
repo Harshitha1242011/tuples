@@ -1,0 +1,14 @@
+def palindrome(r):
+    e = len(r)-1
+    s=0
+    while(s<e):
+        if(r[s]!=r[e]):
+            return False
+        s+=1
+        e-=1
+    return True 
+r=(1,4,5,5,4,1)
+if(palindrome(r)):
+    print("the tuple is a flip-flop")
+else:
+    print("the tuple is not a flip-flop")
